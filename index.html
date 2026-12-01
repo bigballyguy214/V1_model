@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Venues</title>
+<table>
+  <thead><tr><th>Name</th><th>Type</th><th>Address</th></tr></thead>
+  <tbody id="venues"></tbody>
+</table>
+<script>
+fetch("/venues").then(response => response.json()).then(rows => {
+  for (const row of rows) {
+    const tr = document.getElementById("venues").insertRow();
+    for (const value of row) tr.insertCell().textContent = value;
+  }
+});
+</script>
+</html>
