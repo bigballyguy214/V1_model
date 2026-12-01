@@ -85,7 +85,7 @@ single_pred = model.predict(single_row)[0]
 rec_decision = recommend(single_pred)
 
 print("=== Row Feature Values ===")
-print(single_row.to_string(index=False))
+display(single_row)
 
 print("\n=== Prediction & Recommendation Decision ===")
 print(f"Actual Rating:       {actual_rating}")
